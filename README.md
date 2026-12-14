@@ -1,6 +1,14 @@
 # Currency & Tax Calculator Utility
 
-A lightweight command-line **Currency & Tax Calculator** built in Java, using **Apache Maven** to standardize the build lifecycle, automate testing, manage dependencies, and package a self-contained executable JAR.
+![Java](https://img.shields.io/badge/Java-17%2B-007396?logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven&logoColor=white)
+![JUnit5](https://img.shields.io/badge/Tests-JUnit%205-25A162?logo=junit5&logoColor=white)
+![Gson](https://img.shields.io/badge/JSON-Gson%202.10.1-4285F4?logo=google&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-blue)
+
+A lightweight command-line **Currency & Tax Calculator** built in **Java** and powered by **Apache Maven** — standardizing the build lifecycle, automating **JUnit 5** unit testing, integrating **Google Gson** for JSON output, and packaging a **self-contained executable fat JAR**.
+
+**Keywords:** java maven cli tool, gst tax calculator java, maven shade plugin executable jar, junit 5 unit testing example, gson json formatting, maven build lifecycle, fat jar / uber jar.
 
 > **Experiment 2 — Using Maven to simplify the build process**
 > Scenario: FinTech Corp migrates a utility that was previously compiled by hand (`javac`) with manually downloaded JARs — eliminating "works on my machine" errors.
